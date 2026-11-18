@@ -1,147 +1,106 @@
-# mrakzize — Full‑Stack Developer & Entrepreneur
+# Hey there, I'm mrakzize 👋
 
-[![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
-[![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=white)](https://reactjs.org)
-[![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white)](https://nextjs.org)
-[![MySQL](https://img.shields.io/badge/-MySQL-00758F?logo=mysql&logoColor=white)](https://www.mysql.com)
-[![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com)
-[![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
-[![Website](https://img.shields.io/badge/Portfolio-Visit-4CAF50?logo=google-chrome&logoColor=white)](https://your-portfolio.example.com)
+### Full-Stack Developer | Building Web Applications, SaaS & Digital Products
 
----
+I'm a passionate **Full-Stack Developer** who enjoys turning ideas into functional, modern web applications.
 
-A results-driven Full‑Stack Developer and Entrepreneur focused on building scalable, maintainable, and high-performance digital products. I specialize in Laravel, React, and Next.js backed by strong database expertise in MySQL, MongoDB, and PostgreSQL. I partner with founders and businesses to turn product ideas into production-grade web applications, scale systems, and automate operations to drive measurable growth.
+My primary stack revolves around **Laravel, React, Next.js, and TypeScript**, with experience working with relational and NoSQL databases.
+
+Beyond writing code, I'm interested in **entrepreneurship, SaaS development, AI-powered tools, and automation**. I enjoy exploring how technology can solve real-world problems and create opportunities for businesses.
 
 ---
 
-## About Me
+## 🚀 About Me
 
-I build pragmatic web applications that solve business problems. With experience across product development, system architecture, and go‑to‑market execution, I combine hands-on engineering with an entrepreneur’s mindset:
-
-- I design and implement robust APIs and backend services with Laravel (PHP).
-- I build responsive, fast frontends with React and Next.js.
-- I model and scale data using MySQL, PostgreSQL, and MongoDB.
-- I automate dev workflows and production pipelines to minimize risk and accelerate delivery.
-
-Whether you're launching an MVP, modernizing an existing product, or automating internal processes, I focus on delivering clear value quickly and sustainably.
-
----
-
-## Tech Stack
-
-Frontend
-- React
-- Next.js
-- TypeScript / JavaScript
-- Tailwind CSS / CSS-in-JS
-
-Backend
-- Laravel (PHP)
-- RESTful APIs & GraphQL patterns
-- Authentication, authorization, RBAC
-
-Databases & Storage
-- MySQL (ACID relational)
-- PostgreSQL (advanced relational features)
-- MongoDB (document model)
-- Redis (caching, queues)
-
-DevOps & Tools
-- Docker, Git, CI/CD (GitHub Actions)
-- Nginx, PM2, Supervisord
-- AWS / DigitalOcean / Vercel / Railway
-- Observability: Sentry, Prometheus basics
-
-Other
-- Unit & integration testing
-- Event-driven architectures, webhooks, queues
-- Payment integrations (Stripe, PayPal)
+- 💻 Building full-stack web applications with **Laravel, React, and Next.js**
+- 🧠 Exploring **AI integrations, automation, and SaaS products**
+- 🛠️ Interested in backend architecture, APIs, and database design
+- 🌐 Developing websites and digital solutions for businesses
+- 📱 Learning and exploring new technologies, including **Dart & Flutter**
+- 🎯 Focused on improving my skills, building useful products, and growing as a developer
+- 🇲🇦 Based in **Morocco**
 
 ---
 
-## Skills & Services
+## 🛠️ Tech Stack
 
-I offer a range of services for startups and small-to-medium businesses:
+### Frontend
 
-- Product strategy & technical consulting
-- MVP design and rapid iteration
-- Backend API design, development, and scaling
-- Modern frontend development with a focus on UX and performance
-- Database schema design, optimization, and migrations
-- System automation: CI/CD pipelines, scheduled jobs, and observability
-- E‑commerce and subscription systems
-- Performance tuning, caching, and horizontal scaling
-- Team leadership and mentorship for engineering teams
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-How I work
-1. Discover: clarify goals, constraints, and key metrics.
-2. Plan: propose pragmatic architecture and deliverables.
-3. Build: ship iterative releases with tests and documentation.
-4. Scale & Automate: optimize operations and introduce automation.
+### Backend
 
----
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-## Featured Projects
+### Databases
 
-Below are placeholder entries you can replace with links and short descriptions for live projects or case studies.
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-- Project: Awesome SaaS (placeholder)
-  - Tech: Laravel, React, PostgreSQL, Redis
-  - Summary: Multi-tenant SaaS platform for subscription management and analytics.
-  - Highlights: Automated billing, modular API, role-based access control.
+### Tools & Platforms
 
-- Project: Marketplace (placeholder)
-  - Tech: Next.js, MongoDB, Stripe
-  - Summary: High-concurrency marketplace with server-side rendering and optimized search.
-  - Highlights: Fast SSR pages, resilient payment flows, background job processing.
-
-- Project: Automation Engine (placeholder)
-  - Tech: Laravel, MySQL, Docker
-  - Summary: Workflow automation platform for internal business processes.
-  - Highlights: Scalable queue processing, audit logs, low-latency webhooks.
-
-(Replace the placeholders above with project repo links, live demos, and one- or two-sentence outcomes — e.g., traffic, revenue, time‑savings, conversion improvements.)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## Contact & Socials
+## 💡 What I'm Interested In
 
-Let's talk about your next project or how I can help scale what you already have.
+**Full-Stack Development**
 
-- Email: hello@your-domain.example (replace with your email)
-- GitHub: https://github.com/mrakzize
-- LinkedIn: https://www.linkedin.com/in/your-profile
-- Portfolio: https://your-portfolio.example.com
-- Twitter / X: https://twitter.com/yourhandle
+Building complete applications, from responsive user interfaces to APIs, authentication systems, and backend infrastructure.
 
-Prefer a quick chat? Send a short email with a description of your product and goals — I’ll reply with availability and next steps.
+**SaaS & Product Development**
 
----
+Exploring ideas, developing MVPs, and creating digital products that solve practical problems.
 
-## Availability & Work Terms
+**AI & Automation**
 
-- Open to contract, freelance, and advisory engagements.
-- Typical engagement: MVPs (4–12 weeks), medium projects (3–6 months), ongoing retainer for product ops.
-- Work hours: flexible; timezone & communication expectations agreed per engagement.
+Integrating AI into applications, automating repetitive tasks, and experimenting with tools such as n8n.
+
+**Freelancing & Entrepreneurship**
+
+Helping businesses establish their online presence through websites, custom applications, and practical digital solutions.
 
 ---
 
-## Why work with me
+## 🔨 What I'm Working On
 
-- I combine product thinking with engineering discipline.
-- I ship production-ready systems, not just prototypes.
-- I focus on sustainability: readable code, automated tests, and repeatable processes.
-- I help founders focus on growth while I handle technical execution.
-
----
-
-If you'd like, I can:
-- generate a ready-to-publish GitHub README for one of your projects,
-- scaffold a project template (Laravel + Next.js),
-- or draft an introductory outreach email for potential clients.
-
-Ready to proceed? Reach out through the contact details above.
+- Building and experimenting with **full-stack web applications**
+- Exploring **SaaS ideas and AI-powered developer tools**
+- Developing **web solutions for local businesses**
+- Improving my knowledge of **software architecture and backend development**
+- Learning **Dart and Flutter** for cross-platform application development
 
 ---
 
-License: CC0 or specify your preferred license.
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrakzize&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrakzize&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing technology, interesting project ideas, and potential collaborations.
+
+[![GitHub](https://img.shields.io/badge/GitHub-mrakzize-181717?style=for-the-badge&logo=github)](https://github.com/mrakzize)
+
+---
+
+*"Build, learn, experiment, and keep improving."*
